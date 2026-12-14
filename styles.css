@@ -1,0 +1,856 @@
+
+/* =====================================
+   TRAVELS PLAZA
+   TASK 3 - RESPONSIVE DESIGN
+===================================== */
+
+/* GLOBAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f9fc;
+    color: #172b3a;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* HEADER */
+
+.header {
+    background-color: #102b46;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo h1 {
+    font-size: 27px;
+    letter-spacing: 2px;
+}
+
+.logo p {
+    color: #65d6d0;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.navbar {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.3s;
+}
+
+.navbar a:hover {
+    color: #65d6d0;
+}
+
+/* HERO SECTION */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 65px 7%;
+    background-color: #e5f5f5;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-label,
+.section-label {
+    color: #078b91;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero-content h2 {
+    font-size: 43px;
+    line-height: 1.2;
+    color: #102b46;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    color: #526779;
+    font-size: 16px;
+    max-width: 520px;
+    margin-bottom: 30px;
+}
+
+.explore-button {
+    display: inline-block;
+    background-color: #087e8b;
+    color: white;
+    padding: 13px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background-color 0.3s;
+}
+
+.explore-button:hover {
+    background-color: #102b46;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* DESTINATIONS */
+
+.destinations {
+    padding: 75px 7%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    color: #102b46;
+    margin-bottom: 10px;
+}
+
+.section-heading > p:last-child {
+    color: #718096;
+}
+
+.destination-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    width: 100%;
+}
+
+.destination-container > .destination-card {
+    width: 100%;
+    min-width: 0;
+}
+
+.destination-card {
+    background: #ffffff;
+    border: 2px solid transparent;
+    border-radius: 16px;
+
+    background-image:
+        linear-gradient(#ffffff, #ffffff),
+        linear-gradient(135deg, #45b6ff, #f58bd5);
+
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+
+    box-shadow:
+        0 0 10px rgba(69, 182, 255, 0.25),
+        0 0 12px rgba(245, 139, 213, 0.20);
+
+    transition: all 0.3s ease;
+}
+
+.destination-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 0 15px rgba(69, 182, 255, 0.65),
+        0 0 25px rgba(245, 139, 213, 0.55);
+}
+
+.destination-card:hover {
+    transform: translateY(-7px);
+}
+
+.destination-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 22px;
+}
+
+.card-content h3 {
+    color: #087e8b;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.card-content p {
+    color: #526779;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.card-content a {
+    color: #087e8b;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* ABOUT SECTION */
+
+.about {
+    background-color: #e5f5f5;
+    padding: 70px 10%;
+    text-align: center;
+}
+
+.about-content {
+    max-width: 800px;
+    margin: auto;
+}
+
+.about h2 {
+    font-size: 32px;
+    color: #102b46;
+    margin-bottom: 18px;
+}
+
+.about-content > p:last-child {
+    color: #526779;
+    font-size: 16px;
+}
+
+/* CONTACT SECTION */
+
+.contact {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: white;
+}
+
+.contact h2 {
+    color: #102b46;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.contact p {
+    color: #526779;
+    margin-bottom: 22px;
+}
+
+.contact-link {
+    display: inline-block;
+    background-color: #087e8b;
+    color: white;
+    text-decoration: none;
+    padding: 12px 28px;
+    border-radius: 6px;
+}
+
+/* FOOTER */
+
+.footer {
+    background-color: #102b46;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.footer h2 {
+    letter-spacing: 2px;
+}
+
+.footer p {
+    color: #a9c4d5;
+    margin-top: 8px;
+}
+
+.footer .copyright {
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+/* =====================================
+   TABLET RESPONSIVENESS
+===================================== */
+
+@media screen and (max-width: 992px) {
+
+    .header {
+        padding: 20px 5%;
+    }
+
+    .navbar {
+        gap: 18px;
+    }
+
+    .hero {
+        padding: 50px 5%;
+        gap: 25px;
+    }
+
+    .hero-content h2 {
+        font-size: 34px;
+    }
+
+    .hero-image img {
+        height: 320px;
+    }
+
+    .destination-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* =====================================
+   MOBILE RESPONSIVENESS
+===================================== */
+
+@media screen and (max-width: 600px) {
+
+    /* HEADER */
+
+    .header {
+        flex-direction: column;
+        text-align: center;
+        padding: 22px 15px;
+    }
+
+    .logo h1 {
+        font-size: 23px;
+    }
+
+    .navbar {
+        justify-content: center;
+        gap: 12px 20px;
+    }
+
+    .navbar a {
+        font-size: 14px;
+    }
+
+    /* HERO */
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .hero-content h2 {
+        font-size: 29px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .hero-image img {
+        height: 230px;
+    }
+
+    /* DESTINATIONS */
+
+    .destinations {
+        padding: 45px 20px;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .destination-container {
+        grid-template-columns: 1fr;
+    }
+
+    .destination-card img {
+        height: 220px;
+    }
+
+    /* ABOUT */
+
+    .about {
+        padding: 45px 22px;
+    }
+
+    .about h2 {
+        font-size: 26px;
+    }
+
+    /* CONTACT */
+
+    .contact {
+        padding: 45px 20px;
+    }
+
+    .contact h2 {
+        font-size: 25px;
+    }
+
+    /* FOOTER */
+
+    .footer h2 {
+        font-size: 21px;
+    }
+
+}
+
+/* =====================================
+   MULTIPLE WEBSITE THEMES
+===================================== */
+
+/* Ocean Breeze - Default */
+.hero {
+    transition: background-color 0.5s ease;
+}
+
+.hero .hero-content h2 {
+    transition: color 0.5s ease;
+}
+
+/* Lavender Sky */
+.hero.theme-lavender {
+    background-color: #DCE8F8;
+}
+
+.hero.theme-lavender .hero-content h2 {
+    color: #514078;
+}
+
+/* Sunset Escape */
+.hero.theme-sunset {
+    background-color: #FFF0DF;
+}
+
+.hero.theme-sunset .hero-content h2 {
+    color: #C45B32;
+}
+
+/* Forest Adventure */
+.hero.theme-forest {
+    background-color: #E0F0E6;
+}
+
+.hero.theme-forest .hero-content h2 {
+    color: #24734B;
+}
+
+/* Theme Button */
+.theme-button {
+    display: inline-block;
+    background-color: #102B46;
+    color: white;
+    padding: 13px 25px;
+    margin: 15px 0 0 10px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.theme-button:hover {
+    background-color: #087E8B;
+    transform: translateY(-3px);
+}
+
+/* =====================================
+   TASK 5 - API INTEGRATION
+   DYNAMIC COUNTRY SECTION
+===================================== */
+
+.country-section {
+    padding: 75px 7%;
+    background-color: #edf6fa;
+}
+
+.country-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    margin-top: 35px;
+}
+
+.country-card {
+    background-color: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+    transition: transform 0.3s ease;
+}
+
+.country-card:hover {
+    transform: translateY(-7px);
+}
+
+.country-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    background-color: #e5edf2;
+}
+
+.country-info {
+    padding: 22px;
+}
+
+.country-info h3 {
+    color: #102b46;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.country-info p {
+    color: #526779;
+    font-size: 15px;
+    margin-bottom: 9px;
+}
+
+.country-info strong {
+    color: #087e8b;
+}
+
+.api-message {
+    text-align: center;
+    color: #087e8b;
+    padding: 25px;
+}
+
+.api-error {
+    text-align: center;
+    color: #c0392b;
+    padding: 20px;
+}
+
+/* API RESPONSIVENESS */
+
+@media screen and (max-width: 992px) {
+
+    .country-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media screen and (max-width: 600px) {
+
+    .country-section {
+        padding: 45px 20px;
+    }
+
+    .country-container {
+        grid-template-columns: 1fr;
+    }
+
+    .country-card img {
+        height: 210px;
+    }
+
+}
+
+/* =====================================
+   TASK 5 - WEATHER API SECTION
+===================================== */
+
+.weather-section {
+    padding: 75px 7%;
+    background-color: #edf6fa;
+}
+
+.weather-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    margin-top: 35px;
+}
+
+.weather-card {
+    background: white;
+    border-radius: 14px;
+    padding: 28px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+    transition: transform 0.3s ease;
+}
+
+.weather-card:hover {
+    transform: translateY(-6px);
+}
+
+.weather-card h3 {
+    color: #102b46;
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.weather-condition {
+    color: #087e8b;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.weather-temperature {
+    font-size: 43px;
+    color: #102b46;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.weather-card p {
+    color: #526779;
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+.weather-credit {
+    text-align: center;
+    color: #718096;
+    margin-top: 35px;
+    font-size: 13px;
+}
+
+.weather-credit a {
+    color: #087e8b;
+    text-decoration: none;
+}
+
+@media screen and (max-width: 992px) {
+    .weather-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .weather-section {
+        padding: 45px 20px;
+    }
+
+    .weather-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =====================================
+   TASK 6 - CONTACT FORM STYLING
+===================================== */
+
+.contact-content {
+    max-width: 650px;
+    margin: auto;
+}
+
+.contact-content h2 {
+    color: #102b46;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+#contactForm {
+    background-color: #f5f9fc;
+    padding: 30px;
+    margin-top: 30px;
+    border-radius: 12px;
+    text-align: left;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    color: #102b46;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd5e0;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #087e8b;
+    box-shadow: 0 0 5px rgba(8, 126, 139, 0.2);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.submit-button {
+    background-color: #087e8b;
+    color: white;
+    padding: 13px 28px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.submit-button:hover {
+    background-color: #102b46;
+    transform: translateY(-2px);
+}
+
+.error-message {
+    display: block;
+    color: #c0392b;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.form-message {
+    margin-top: 18px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* FORM MOBILE RESPONSIVENESS */
+
+@media screen and (max-width: 600px) {
+
+    #contactForm {
+        padding: 20px;
+    }
+
+    .contact-content h2 {
+        font-size: 25px;
+    }
+
+    .submit-button {
+        width: 100%;
+    }
+
+}
+
+/* =====================================
+   TASK 7 - BOOTSTRAP NAVBAR
+===================================== */
+
+.header .navbar {
+    padding: 0;
+}
+
+.header .navbar-brand {
+    margin-right: 20px;
+}
+
+.header .nav-link {
+    color: white;
+    font-size: 15px;
+    transition: color 0.3s ease;
+}
+
+.header .nav-link:hover,
+.header .nav-link:focus {
+    color: #65d6d0;
+}
+
+.header .navbar-toggler {
+    border-color: #65d6d0;
+}
+
+.header .navbar-toggler:focus {
+    box-shadow: 0 0 5px #65d6d0;
+}
+
+.header .navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+}
+.explore-button {
+    background: linear-gradient(135deg, #087e8b, #45b6ff);
+    border: none;
+    padding: 12px 28px;
+    border-radius: 30px;
+    color: white;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.explore-button:hover {
+    background: linear-gradient(135deg, #45b6ff, #f58bd5);
+    transform: translateY(-3px);
+    box-shadow: 0 0 15px rgba(69, 182, 255, 0.5);
+}
+/* MOBILE RESPONSIVE HERO SECTION */
+
+@media (max-width: 768px) {
+
+    .hero {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .hero-content {
+        width: 100%;
+        text-align: center;
+    }
+
+    .hero-content h2 {
+        font-size: 32px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+    .hero-image {
+        width: 100%;
+        margin-top: 30px;
+    }
+
+    .hero-image img {
+        width: 100%;
+        max-width: 500px;
+        height: auto;
+        display: block;
+        margin: auto;
+    }
+
+    .theme-button {
+        margin-top: 15px;
+    }
+}
